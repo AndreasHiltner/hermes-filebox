@@ -1,0 +1,10 @@
+# CODEOWNERS — Schutz-Regeln für kritische Branches
+#
+# AndreasHiltner ist Owner von master.
+# GitHub markiert Reviews als "required" (Branch Protection auf Pro-Plan).
+
+# Default-Owner für alles
+*       @AndreasHiltner
+
+# Master: ausschließlich Andreas
+master          @AndreasHiltner
